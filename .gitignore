@@ -1,0 +1,21 @@
+# Virtual Environments
+env/
+genai_env/
+vector_store_Web_assistant/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
